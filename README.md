@@ -1,4 +1,4 @@
-# Task 3 - Dashboard Design.
+# Task 3 - Business Performance Dashboard.
 Delivered Insights:
 1.Total Revenue
 2.Total Profit
